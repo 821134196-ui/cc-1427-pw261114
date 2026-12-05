@@ -1,0 +1,3259 @@
+{
+  "width": 60.0,
+  "thresholds": {
+    "host-a:net.rx": 100.0,
+    "host-b:disk.writes": 24.0,
+    "host-c:http.requests": 40.0
+  },
+  "reports": {
+    "aligned": [
+      {
+        "target": "host-a:net.rx",
+        "rate": {
+          "complete_windows": 13,
+          "blind_windows": 6,
+          "mae": 0.0,
+          "rmse": 0.0
+        },
+        "alerts": {
+          "true_spike_windows": 2,
+          "fired": 2,
+          "true_positive": 2,
+          "false_positive": 0,
+          "false_negative": 0,
+          "revoked": 0,
+          "blind_spot_notices": 0,
+          "false_alert_details": [],
+          "missed_alert_details": []
+        },
+        "reconciliation": {
+          "true_total": 73800.0,
+          "observed_in_windows": 70300.0,
+          "unplaced": 3000.0,
+          "permanently_lost_at_restarts": 500.0,
+          "tail_unobserved": 0.0,
+          "accounted_fraction": 1.0
+        },
+        "publications": 19,
+        "revisions": 0
+      },
+      {
+        "target": "host-b:disk.writes",
+        "rate": {
+          "complete_windows": 13,
+          "blind_windows": 6,
+          "mae": 0.0,
+          "rmse": 0.0
+        },
+        "alerts": {
+          "true_spike_windows": 4,
+          "fired": 4,
+          "true_positive": 4,
+          "false_positive": 0,
+          "false_negative": 0,
+          "revoked": 0,
+          "blind_spot_notices": 0,
+          "false_alert_details": [],
+          "missed_alert_details": []
+        },
+        "reconciliation": {
+          "true_total": 30000.0,
+          "observed_in_windows": 27840.0,
+          "unplaced": 2040.0,
+          "permanently_lost_at_restarts": 120.0,
+          "tail_unobserved": 0.0,
+          "accounted_fraction": 1.0
+        },
+        "publications": 19,
+        "revisions": 0
+      },
+      {
+        "target": "host-c:http.requests",
+        "rate": {
+          "complete_windows": 15,
+          "blind_windows": 4,
+          "mae": 0.0,
+          "rmse": 0.0
+        },
+        "alerts": {
+          "true_spike_windows": 1,
+          "fired": 1,
+          "true_positive": 1,
+          "false_positive": 0,
+          "false_negative": 0,
+          "revoked": 0,
+          "blind_spot_notices": 0,
+          "false_alert_details": [],
+          "missed_alert_details": []
+        },
+        "reconciliation": {
+          "true_total": 26400.0,
+          "observed_in_windows": 25300.0,
+          "unplaced": 1000.0,
+          "permanently_lost_at_restarts": 100.0,
+          "tail_unobserved": 0.0,
+          "accounted_fraction": 1.0
+        },
+        "publications": 19,
+        "revisions": 0
+      }
+    ],
+    "provisional": [
+      {
+        "target": "host-a:net.rx",
+        "rate": {
+          "complete_windows": 15,
+          "blind_windows": 4,
+          "mae": 0.0,
+          "rmse": 0.0
+        },
+        "alerts": {
+          "true_spike_windows": 2,
+          "fired": 2,
+          "true_positive": 2,
+          "false_positive": 0,
+          "false_negative": 0,
+          "revoked": 0,
+          "blind_spot_notices": 0,
+          "false_alert_details": [],
+          "missed_alert_details": []
+        },
+        "reconciliation": {
+          "true_total": 73800.0,
+          "observed_in_windows": 70300.0,
+          "unplaced": 3000.0,
+          "permanently_lost_at_restarts": 500.0,
+          "tail_unobserved": 0.0,
+          "accounted_fraction": 1.0
+        },
+        "publications": 41,
+        "revisions": 6
+      },
+      {
+        "target": "host-b:disk.writes",
+        "rate": {
+          "complete_windows": 13,
+          "blind_windows": 6,
+          "mae": 0.0,
+          "rmse": 0.0
+        },
+        "alerts": {
+          "true_spike_windows": 4,
+          "fired": 4,
+          "true_positive": 4,
+          "false_positive": 0,
+          "false_negative": 0,
+          "revoked": 0,
+          "blind_spot_notices": 0,
+          "false_alert_details": [],
+          "missed_alert_details": []
+        },
+        "reconciliation": {
+          "true_total": 30000.0,
+          "observed_in_windows": 27840.0,
+          "unplaced": 2040.0,
+          "permanently_lost_at_restarts": 120.0,
+          "tail_unobserved": 0.0,
+          "accounted_fraction": 1.0
+        },
+        "publications": 38,
+        "revisions": 2
+      },
+      {
+        "target": "host-c:http.requests",
+        "rate": {
+          "complete_windows": 17,
+          "blind_windows": 2,
+          "mae": 0.0,
+          "rmse": 0.0
+        },
+        "alerts": {
+          "true_spike_windows": 1,
+          "fired": 1,
+          "true_positive": 1,
+          "false_positive": 0,
+          "false_negative": 0,
+          "revoked": 0,
+          "blind_spot_notices": 0,
+          "false_alert_details": [],
+          "missed_alert_details": []
+        },
+        "reconciliation": {
+          "true_total": 26400.0,
+          "observed_in_windows": 25300.0,
+          "unplaced": 1000.0,
+          "permanently_lost_at_restarts": 100.0,
+          "tail_unobserved": 0.0,
+          "accounted_fraction": 1.0
+        },
+        "publications": 44,
+        "revisions": 2
+      }
+    ],
+    "naive": [
+      {
+        "target": "host-a:net.rx",
+        "rate": {
+          "complete_windows": 19,
+          "blind_windows": 0,
+          "mae": 8.4211,
+          "rmse": 14.3856
+        },
+        "alerts": {
+          "true_spike_windows": 2,
+          "fired": 2,
+          "true_positive": 2,
+          "false_positive": 0,
+          "false_negative": 0,
+          "revoked": 0,
+          "blind_spot_notices": 0,
+          "false_alert_details": [],
+          "missed_alert_details": []
+        },
+        "reconciliation": {
+          "true_total": 73800.0,
+          "observed_in_windows": 70300.0,
+          "unplaced": 3000.0,
+          "permanently_lost_at_restarts": 500.0,
+          "tail_unobserved": 0.0,
+          "accounted_fraction": 1.0
+        },
+        "publications": 19,
+        "revisions": 0
+      },
+      {
+        "target": "host-b:disk.writes",
+        "rate": {
+          "complete_windows": 18,
+          "blind_windows": 1,
+          "mae": 6.1481,
+          "rmse": 12.1065
+        },
+        "alerts": {
+          "true_spike_windows": 4,
+          "fired": 5,
+          "true_positive": 4,
+          "false_positive": 1,
+          "false_negative": 0,
+          "revoked": 0,
+          "blind_spot_notices": 0,
+          "false_alert_details": [
+            "host-b:disk.writes 窗口起始 1080s：报 26.00/s，真值 12.00/s（来源 normal）"
+          ],
+          "missed_alert_details": []
+        },
+        "reconciliation": {
+          "true_total": 30000.0,
+          "observed_in_windows": 27840.0,
+          "unplaced": 2040.0,
+          "permanently_lost_at_restarts": 120.0,
+          "tail_unobserved": 0.0,
+          "accounted_fraction": 1.0
+        },
+        "publications": 18,
+        "revisions": 0
+      },
+      {
+        "target": "host-c:http.requests",
+        "rate": {
+          "complete_windows": 19,
+          "blind_windows": 0,
+          "mae": 0.9649,
+          "rmse": 2.3258
+        },
+        "alerts": {
+          "true_spike_windows": 1,
+          "fired": 0,
+          "true_positive": 0,
+          "false_positive": 0,
+          "false_negative": 1,
+          "revoked": 0,
+          "blind_spot_notices": 0,
+          "false_alert_details": [],
+          "missed_alert_details": [
+            "host-c:http.requests 窗口起始 480s：真值 46.67/s 未报"
+          ]
+        },
+        "reconciliation": {
+          "true_total": 26400.0,
+          "observed_in_windows": 25300.0,
+          "unplaced": 1000.0,
+          "permanently_lost_at_restarts": 100.0,
+          "tail_unobserved": 0.0,
+          "accounted_fraction": 1.0
+        },
+        "publications": 19,
+        "revisions": 0
+      }
+    ]
+  },
+  "event_counts": {
+    "aligned": {
+      "blind_spot": 16
+    },
+    "provisional": {
+      "pending": 7,
+      "revoked": 0,
+      "blind_spot": 34
+    }
+  },
+  "side_outputs": {
+    "aligned": [
+      {
+        "target": "host-a:net.rx",
+        "ts": 270.0,
+        "ingest_ts": 270.0,
+        "kind": "unplaced_gap",
+        "detail": "[gap] host-a:net.rx 170->270s: 采集缺口 100s，增量 5000 真实但无法定位到具体窗口，记 unplaced，不补造速率"
+      },
+      {
+        "target": "host-a:net.rx",
+        "ts": 260.0,
+        "ingest_ts": 260.0,
+        "kind": "unplaced_gap",
+        "detail": "[gap] host-a:net.rx 170->260s: 采集缺口 90s，增量 4500 真实但无法定位到具体窗口，记 unplaced，不补造速率"
+      },
+      {
+        "target": "host-a:net.rx",
+        "ts": 250.0,
+        "ingest_ts": 250.0,
+        "kind": "unplaced_gap",
+        "detail": "[gap] host-a:net.rx 170->250s: 采集缺口 80s，增量 4000 真实但无法定位到具体窗口，记 unplaced，不补造速率"
+      },
+      {
+        "target": "host-c:http.requests",
+        "ts": 300.0,
+        "ingest_ts": 300.0,
+        "kind": "unplaced_gap",
+        "detail": "[gap] host-c:http.requests 230->300s: 采集缺口 70s，增量 1400 真实但无法定位到具体窗口，记 unplaced，不补造速率"
+      },
+      {
+        "target": "host-c:http.requests",
+        "ts": 290.0,
+        "ingest_ts": 290.0,
+        "kind": "unplaced_gap",
+        "detail": "[gap] host-c:http.requests 240->290s: 采集缺口 50s，增量 1000 真实但无法定位到具体窗口，记 unplaced，不补造速率"
+      },
+      {
+        "target": "host-a:net.rx",
+        "ts": 305.0,
+        "ingest_ts": 305.0,
+        "kind": "unplaced_reset",
+        "detail": "[reset] host-a:net.rx 300->305s: 计数器 15000->0 归零重启，只承认新进程观测值 0，重启前丢失部分不猜测"
+      },
+      {
+        "target": "host-b:disk.writes",
+        "ts": 460.0,
+        "ingest_ts": 460.0,
+        "kind": "unplaced_gap",
+        "detail": "[gap] host-b:disk.writes 390->460s: 采集缺口 70s，增量 840 真实但无法定位到具体窗口，记 unplaced，不补造速率"
+      },
+      {
+        "target": "host-b:disk.writes",
+        "ts": 450.0,
+        "ingest_ts": 450.0,
+        "kind": "unplaced_gap",
+        "detail": "[gap] host-b:disk.writes 400->450s: 采集缺口 50s，增量 600 真实但无法定位到具体窗口，记 unplaced，不补造速率"
+      },
+      {
+        "target": "host-b:disk.writes",
+        "ts": 600.0,
+        "ingest_ts": 600.0,
+        "kind": "unplaced_reset",
+        "detail": "[reset] host-b:disk.writes 590->600s: 计数器 10680->0 归零重启，只承认新进程观测值 0，重启前丢失部分不猜测"
+      },
+      {
+        "target": "host-a:net.rx",
+        "ts": 860.0,
+        "ingest_ts": 860.0,
+        "kind": "unplaced_reset_gap",
+        "detail": "[reset_gap] host-a:net.rx 770->860s: 离线期间重启（32250->2250，缺口 90s），新进程观测 2250 不可定位，记 unplaced"
+      },
+      {
+        "target": "host-a:net.rx",
+        "ts": 850.0,
+        "ingest_ts": 850.0,
+        "kind": "unplaced_reset_gap",
+        "detail": "[reset_gap] host-a:net.rx 780->850s: 离线期间重启（32750->1750，缺口 70s），新进程观测 1750 不可定位，记 unplaced"
+      },
+      {
+        "target": "host-a:net.rx",
+        "ts": 820.0,
+        "ingest_ts": 820.0,
+        "kind": "unplaced_reset",
+        "detail": "[reset] host-a:net.rx 810->820s: 计数器 34250->250 归零重启，只承认新进程观测值 250，重启前丢失部分不猜测"
+      },
+      {
+        "target": "host-a:net.rx",
+        "ts": 815.0,
+        "ingest_ts": 815.0,
+        "kind": "unplaced_reset",
+        "detail": "[reset] host-a:net.rx 810->815s: 计数器 34250->0 归零重启，只承认新进程观测值 0，重启前丢失部分不猜测"
+      },
+      {
+        "target": "host-c:http.requests",
+        "ts": 910.0,
+        "ingest_ts": 910.0,
+        "kind": "unplaced_reset",
+        "detail": "[reset] host-c:http.requests 890->910s: 计数器 20200->100 归零重启，只承认新进程观测值 100，重启前丢失部分不猜测"
+      },
+      {
+        "target": "host-c:http.requests",
+        "ts": 905.0,
+        "ingest_ts": 905.0,
+        "kind": "unplaced_reset",
+        "detail": "[reset] host-c:http.requests 890->905s: 计数器 20200->0 归零重启，只承认新进程观测值 0，重启前丢失部分不猜测"
+      },
+      {
+        "target": "host-b:disk.writes",
+        "ts": 1120.0,
+        "ingest_ts": 1120.0,
+        "kind": "unplaced_gap",
+        "detail": "[gap] host-b:disk.writes 990->1120s: 采集缺口 130s，增量 1560 真实但无法定位到具体窗口，记 unplaced，不补造速率"
+      },
+      {
+        "target": "host-b:disk.writes",
+        "ts": 1000.0,
+        "ingest_ts": 1123.3100985531428,
+        "kind": "too_late",
+        "detail": "迟到 123s 超过容忍期 120s，窗口终值已发布，样本仅留存不参与聚合"
+      }
+    ],
+    "provisional": [
+      {
+        "target": "host-a:net.rx",
+        "ts": 270.0,
+        "ingest_ts": 270.0,
+        "kind": "unplaced_gap",
+        "detail": "[gap] host-a:net.rx 170->270s: 采集缺口 100s，增量 5000 真实但无法定位到具体窗口，记 unplaced，不补造速率"
+      },
+      {
+        "target": "host-a:net.rx",
+        "ts": 260.0,
+        "ingest_ts": 260.0,
+        "kind": "unplaced_gap",
+        "detail": "[gap] host-a:net.rx 170->260s: 采集缺口 90s，增量 4500 真实但无法定位到具体窗口，记 unplaced，不补造速率"
+      },
+      {
+        "target": "host-a:net.rx",
+        "ts": 250.0,
+        "ingest_ts": 250.0,
+        "kind": "unplaced_gap",
+        "detail": "[gap] host-a:net.rx 170->250s: 采集缺口 80s，增量 4000 真实但无法定位到具体窗口，记 unplaced，不补造速率"
+      },
+      {
+        "target": "host-c:http.requests",
+        "ts": 300.0,
+        "ingest_ts": 300.0,
+        "kind": "unplaced_gap",
+        "detail": "[gap] host-c:http.requests 230->300s: 采集缺口 70s，增量 1400 真实但无法定位到具体窗口，记 unplaced，不补造速率"
+      },
+      {
+        "target": "host-c:http.requests",
+        "ts": 290.0,
+        "ingest_ts": 290.0,
+        "kind": "unplaced_gap",
+        "detail": "[gap] host-c:http.requests 240->290s: 采集缺口 50s，增量 1000 真实但无法定位到具体窗口，记 unplaced，不补造速率"
+      },
+      {
+        "target": "host-a:net.rx",
+        "ts": 305.0,
+        "ingest_ts": 305.0,
+        "kind": "unplaced_reset",
+        "detail": "[reset] host-a:net.rx 300->305s: 计数器 15000->0 归零重启，只承认新进程观测值 0，重启前丢失部分不猜测"
+      },
+      {
+        "target": "host-b:disk.writes",
+        "ts": 460.0,
+        "ingest_ts": 460.0,
+        "kind": "unplaced_gap",
+        "detail": "[gap] host-b:disk.writes 390->460s: 采集缺口 70s，增量 840 真实但无法定位到具体窗口，记 unplaced，不补造速率"
+      },
+      {
+        "target": "host-b:disk.writes",
+        "ts": 450.0,
+        "ingest_ts": 450.0,
+        "kind": "unplaced_gap",
+        "detail": "[gap] host-b:disk.writes 400->450s: 采集缺口 50s，增量 600 真实但无法定位到具体窗口，记 unplaced，不补造速率"
+      },
+      {
+        "target": "host-b:disk.writes",
+        "ts": 600.0,
+        "ingest_ts": 600.0,
+        "kind": "unplaced_reset",
+        "detail": "[reset] host-b:disk.writes 590->600s: 计数器 10680->0 归零重启，只承认新进程观测值 0，重启前丢失部分不猜测"
+      },
+      {
+        "target": "host-a:net.rx",
+        "ts": 860.0,
+        "ingest_ts": 860.0,
+        "kind": "unplaced_reset_gap",
+        "detail": "[reset_gap] host-a:net.rx 770->860s: 离线期间重启（32250->2250，缺口 90s），新进程观测 2250 不可定位，记 unplaced"
+      },
+      {
+        "target": "host-a:net.rx",
+        "ts": 850.0,
+        "ingest_ts": 850.0,
+        "kind": "unplaced_reset_gap",
+        "detail": "[reset_gap] host-a:net.rx 780->850s: 离线期间重启（32750->1750，缺口 70s），新进程观测 1750 不可定位，记 unplaced"
+      },
+      {
+        "target": "host-a:net.rx",
+        "ts": 820.0,
+        "ingest_ts": 820.0,
+        "kind": "unplaced_reset",
+        "detail": "[reset] host-a:net.rx 810->820s: 计数器 34250->250 归零重启，只承认新进程观测值 250，重启前丢失部分不猜测"
+      },
+      {
+        "target": "host-a:net.rx",
+        "ts": 815.0,
+        "ingest_ts": 815.0,
+        "kind": "unplaced_reset",
+        "detail": "[reset] host-a:net.rx 810->815s: 计数器 34250->0 归零重启，只承认新进程观测值 0，重启前丢失部分不猜测"
+      },
+      {
+        "target": "host-c:http.requests",
+        "ts": 910.0,
+        "ingest_ts": 910.0,
+        "kind": "unplaced_reset",
+        "detail": "[reset] host-c:http.requests 890->910s: 计数器 20200->100 归零重启，只承认新进程观测值 100，重启前丢失部分不猜测"
+      },
+      {
+        "target": "host-c:http.requests",
+        "ts": 905.0,
+        "ingest_ts": 905.0,
+        "kind": "unplaced_reset",
+        "detail": "[reset] host-c:http.requests 890->905s: 计数器 20200->0 归零重启，只承认新进程观测值 0，重启前丢失部分不猜测"
+      },
+      {
+        "target": "host-b:disk.writes",
+        "ts": 1120.0,
+        "ingest_ts": 1120.0,
+        "kind": "unplaced_gap",
+        "detail": "[gap] host-b:disk.writes 990->1120s: 采集缺口 130s，增量 1560 真实但无法定位到具体窗口，记 unplaced，不补造速率"
+      },
+      {
+        "target": "host-b:disk.writes",
+        "ts": 1000.0,
+        "ingest_ts": 1123.3100985531428,
+        "kind": "too_late",
+        "detail": "迟到 123s 超容忍期，修正仅作审计，下游应自行决定是否采用"
+      }
+    ],
+    "naive": []
+  },
+  "series": {
+    "host-a:net.rx": {
+      "true": [
+        {
+          "start": 0.0,
+          "rate": 50.0
+        },
+        {
+          "start": 60.0,
+          "rate": 50.0
+        },
+        {
+          "start": 120.0,
+          "rate": 50.0
+        },
+        {
+          "start": 180.0,
+          "rate": 50.0
+        },
+        {
+          "start": 240.0,
+          "rate": 50.0
+        },
+        {
+          "start": 300.0,
+          "rate": 50.0
+        },
+        {
+          "start": 360.0,
+          "rate": 50.0
+        },
+        {
+          "start": 420.0,
+          "rate": 200.0
+        },
+        {
+          "start": 480.0,
+          "rate": 50.0
+        },
+        {
+          "start": 540.0,
+          "rate": 50.0
+        },
+        {
+          "start": 600.0,
+          "rate": 50.0
+        },
+        {
+          "start": 660.0,
+          "rate": 50.0
+        },
+        {
+          "start": 720.0,
+          "rate": 50.0
+        },
+        {
+          "start": 780.0,
+          "rate": 50.0
+        },
+        {
+          "start": 840.0,
+          "rate": 50.0
+        },
+        {
+          "start": 900.0,
+          "rate": 50.0
+        },
+        {
+          "start": 960.0,
+          "rate": 130.0
+        },
+        {
+          "start": 1020.0,
+          "rate": 50.0
+        },
+        {
+          "start": 1080.0,
+          "rate": 50.0
+        },
+        {
+          "start": 1140.0,
+          "rate": 50.0
+        }
+      ],
+      "aligned": [
+        {
+          "start": 0.0,
+          "rate": 50.0,
+          "lower_bound": 50.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 0
+        },
+        {
+          "start": 60.0,
+          "rate": 50.0,
+          "lower_bound": 50.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 0
+        },
+        {
+          "start": 120.0,
+          "rate": null,
+          "lower_bound": 41.6667,
+          "coverage": 50.0,
+          "complete": false,
+          "status": "final",
+          "revision": 0
+        },
+        {
+          "start": 180.0,
+          "rate": null,
+          "lower_bound": 0.0,
+          "coverage": 0.0,
+          "complete": false,
+          "status": "final",
+          "revision": 0
+        },
+        {
+          "start": 240.0,
+          "rate": null,
+          "lower_bound": 41.6667,
+          "coverage": 50.0,
+          "complete": false,
+          "status": "final",
+          "revision": 0
+        },
+        {
+          "start": 300.0,
+          "rate": null,
+          "lower_bound": 45.8333,
+          "coverage": 55.0,
+          "complete": false,
+          "status": "final",
+          "revision": 0
+        },
+        {
+          "start": 360.0,
+          "rate": 50.0,
+          "lower_bound": 50.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 0
+        },
+        {
+          "start": 420.0,
+          "rate": 200.0,
+          "lower_bound": 200.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 0
+        },
+        {
+          "start": 480.0,
+          "rate": 50.0,
+          "lower_bound": 50.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 0
+        },
+        {
+          "start": 540.0,
+          "rate": 50.0,
+          "lower_bound": 50.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 0
+        },
+        {
+          "start": 600.0,
+          "rate": 50.0,
+          "lower_bound": 50.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 0
+        },
+        {
+          "start": 660.0,
+          "rate": 50.0,
+          "lower_bound": 50.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 0
+        },
+        {
+          "start": 720.0,
+          "rate": null,
+          "lower_bound": 41.6667,
+          "coverage": 50.0,
+          "complete": false,
+          "status": "final",
+          "revision": 0
+        },
+        {
+          "start": 780.0,
+          "rate": null,
+          "lower_bound": 0.0,
+          "coverage": 0.0,
+          "complete": false,
+          "status": "final",
+          "revision": 0
+        },
+        {
+          "start": 840.0,
+          "rate": 50.0,
+          "lower_bound": 50.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 0
+        },
+        {
+          "start": 900.0,
+          "rate": 50.0,
+          "lower_bound": 50.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 0
+        },
+        {
+          "start": 960.0,
+          "rate": 130.0,
+          "lower_bound": 130.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 0
+        },
+        {
+          "start": 1020.0,
+          "rate": 50.0,
+          "lower_bound": 50.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 0
+        },
+        {
+          "start": 1080.0,
+          "rate": 50.0,
+          "lower_bound": 50.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 0
+        }
+      ],
+      "provisional": [
+        {
+          "start": 0.0,
+          "rate": 50.0,
+          "lower_bound": 50.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 1
+        },
+        {
+          "start": 60.0,
+          "rate": 50.0,
+          "lower_bound": 50.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 1
+        },
+        {
+          "start": 120.0,
+          "rate": 50.0,
+          "lower_bound": 50.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "revised",
+          "revision": 1
+        },
+        {
+          "start": 180.0,
+          "rate": null,
+          "lower_bound": 8.3333,
+          "coverage": 10.0,
+          "complete": false,
+          "status": "revised",
+          "revision": 1
+        },
+        {
+          "start": 240.0,
+          "rate": null,
+          "lower_bound": 41.6667,
+          "coverage": 50.0,
+          "complete": false,
+          "status": "final",
+          "revision": 1
+        },
+        {
+          "start": 300.0,
+          "rate": null,
+          "lower_bound": 45.8333,
+          "coverage": 55.0,
+          "complete": false,
+          "status": "final",
+          "revision": 1
+        },
+        {
+          "start": 360.0,
+          "rate": 50.0,
+          "lower_bound": 50.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 1
+        },
+        {
+          "start": 420.0,
+          "rate": 200.0,
+          "lower_bound": 200.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 1
+        },
+        {
+          "start": 480.0,
+          "rate": 50.0,
+          "lower_bound": 50.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 1
+        },
+        {
+          "start": 540.0,
+          "rate": 50.0,
+          "lower_bound": 50.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 1
+        },
+        {
+          "start": 600.0,
+          "rate": 50.0,
+          "lower_bound": 50.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 1
+        },
+        {
+          "start": 660.0,
+          "rate": 50.0,
+          "lower_bound": 50.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 1
+        },
+        {
+          "start": 720.0,
+          "rate": 50.0,
+          "lower_bound": 50.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "revised",
+          "revision": 1
+        },
+        {
+          "start": 780.0,
+          "rate": null,
+          "lower_bound": 45.8333,
+          "coverage": 55.0,
+          "complete": false,
+          "status": "revised",
+          "revision": 3
+        },
+        {
+          "start": 840.0,
+          "rate": 50.0,
+          "lower_bound": 50.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 1
+        },
+        {
+          "start": 900.0,
+          "rate": 50.0,
+          "lower_bound": 50.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 1
+        },
+        {
+          "start": 960.0,
+          "rate": 130.0,
+          "lower_bound": 130.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 1
+        },
+        {
+          "start": 1020.0,
+          "rate": 50.0,
+          "lower_bound": 50.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 1
+        },
+        {
+          "start": 1080.0,
+          "rate": 50.0,
+          "lower_bound": 50.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 1
+        },
+        {
+          "start": 1140.0,
+          "rate": 50.0,
+          "lower_bound": 50.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "provisional",
+          "revision": 1
+        }
+      ],
+      "naive": [
+        {
+          "start": 0.0,
+          "rate": 41.666666666666664,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 0
+        },
+        {
+          "start": 60.0,
+          "rate": 50.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 0
+        },
+        {
+          "start": 120.0,
+          "rate": 50.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 0
+        },
+        {
+          "start": 180.0,
+          "rate": 16.666666666666668,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 0
+        },
+        {
+          "start": 240.0,
+          "rate": 83.33333333333333,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 0
+        },
+        {
+          "start": 300.0,
+          "rate": 45.833333333333336,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 0
+        },
+        {
+          "start": 360.0,
+          "rate": 50.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 0
+        },
+        {
+          "start": 420.0,
+          "rate": 175.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 0
+        },
+        {
+          "start": 480.0,
+          "rate": 75.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 0
+        },
+        {
+          "start": 540.0,
+          "rate": 50.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 0
+        },
+        {
+          "start": 600.0,
+          "rate": 50.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 0
+        },
+        {
+          "start": 660.0,
+          "rate": 50.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 0
+        },
+        {
+          "start": 720.0,
+          "rate": 50.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 0
+        },
+        {
+          "start": 780.0,
+          "rate": 45.833333333333336,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 0
+        },
+        {
+          "start": 840.0,
+          "rate": 50.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 0
+        },
+        {
+          "start": 900.0,
+          "rate": 50.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 0
+        },
+        {
+          "start": 960.0,
+          "rate": 116.66666666666667,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 0
+        },
+        {
+          "start": 1020.0,
+          "rate": 63.333333333333336,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 0
+        },
+        {
+          "start": 1080.0,
+          "rate": 50.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 0
+        }
+      ]
+    },
+    "host-b:disk.writes": {
+      "true": [
+        {
+          "start": 0.0,
+          "rate": 12.0
+        },
+        {
+          "start": 60.0,
+          "rate": 12.0
+        },
+        {
+          "start": 120.0,
+          "rate": 42.0
+        },
+        {
+          "start": 180.0,
+          "rate": 42.0
+        },
+        {
+          "start": 240.0,
+          "rate": 12.0
+        },
+        {
+          "start": 300.0,
+          "rate": 12.0
+        },
+        {
+          "start": 360.0,
+          "rate": 12.0
+        },
+        {
+          "start": 420.0,
+          "rate": 12.0
+        },
+        {
+          "start": 480.0,
+          "rate": 12.0
+        },
+        {
+          "start": 540.0,
+          "rate": 12.0
+        },
+        {
+          "start": 600.0,
+          "rate": 12.0
+        },
+        {
+          "start": 660.0,
+          "rate": 78.66666666666667
+        },
+        {
+          "start": 720.0,
+          "rate": 145.33333333333334
+        },
+        {
+          "start": 780.0,
+          "rate": 12.0
+        },
+        {
+          "start": 840.0,
+          "rate": 12.0
+        },
+        {
+          "start": 900.0,
+          "rate": 12.0
+        },
+        {
+          "start": 960.0,
+          "rate": 12.0
+        },
+        {
+          "start": 1020.0,
+          "rate": 12.0
+        },
+        {
+          "start": 1080.0,
+          "rate": 12.0
+        },
+        {
+          "start": 1140.0,
+          "rate": 12.0
+        }
+      ],
+      "aligned": [
+        {
+          "start": 0.0,
+          "rate": 12.0,
+          "lower_bound": 12.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 0
+        },
+        {
+          "start": 60.0,
+          "rate": 12.0,
+          "lower_bound": 12.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 0
+        },
+        {
+          "start": 120.0,
+          "rate": 42.0,
+          "lower_bound": 42.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 0
+        },
+        {
+          "start": 180.0,
+          "rate": 42.0,
+          "lower_bound": 42.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 0
+        },
+        {
+          "start": 240.0,
+          "rate": 12.0,
+          "lower_bound": 12.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 0
+        },
+        {
+          "start": 300.0,
+          "rate": 12.0,
+          "lower_bound": 12.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 0
+        },
+        {
+          "start": 360.0,
+          "rate": null,
+          "lower_bound": 6.0,
+          "coverage": 30.0,
+          "complete": false,
+          "status": "final",
+          "revision": 0
+        },
+        {
+          "start": 420.0,
+          "rate": null,
+          "lower_bound": 6.0,
+          "coverage": 30.0,
+          "complete": false,
+          "status": "final",
+          "revision": 0
+        },
+        {
+          "start": 480.0,
+          "rate": 12.0,
+          "lower_bound": 12.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 0
+        },
+        {
+          "start": 540.0,
+          "rate": null,
+          "lower_bound": 10.0,
+          "coverage": 50.0,
+          "complete": false,
+          "status": "final",
+          "revision": 0
+        },
+        {
+          "start": 600.0,
+          "rate": 12.0,
+          "lower_bound": 12.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 0
+        },
+        {
+          "start": 660.0,
+          "rate": 78.66666666666667,
+          "lower_bound": 78.6667,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 0
+        },
+        {
+          "start": 720.0,
+          "rate": 145.33333333333334,
+          "lower_bound": 145.3333,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 0
+        },
+        {
+          "start": 780.0,
+          "rate": 12.0,
+          "lower_bound": 12.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 0
+        },
+        {
+          "start": 840.0,
+          "rate": 12.0,
+          "lower_bound": 12.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 0
+        },
+        {
+          "start": 900.0,
+          "rate": 12.0,
+          "lower_bound": 12.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 0
+        },
+        {
+          "start": 960.0,
+          "rate": null,
+          "lower_bound": 6.0,
+          "coverage": 30.0,
+          "complete": false,
+          "status": "final",
+          "revision": 0
+        },
+        {
+          "start": 1020.0,
+          "rate": null,
+          "lower_bound": 0.0,
+          "coverage": 0.0,
+          "complete": false,
+          "status": "final",
+          "revision": 0
+        },
+        {
+          "start": 1080.0,
+          "rate": null,
+          "lower_bound": 4.0,
+          "coverage": 20.0,
+          "complete": false,
+          "status": "final",
+          "revision": 0
+        }
+      ],
+      "provisional": [
+        {
+          "start": 0.0,
+          "rate": 12.0,
+          "lower_bound": 12.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 1
+        },
+        {
+          "start": 60.0,
+          "rate": 12.0,
+          "lower_bound": 12.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 1
+        },
+        {
+          "start": 120.0,
+          "rate": 42.0,
+          "lower_bound": 42.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 1
+        },
+        {
+          "start": 180.0,
+          "rate": 42.0,
+          "lower_bound": 42.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 1
+        },
+        {
+          "start": 240.0,
+          "rate": 12.0,
+          "lower_bound": 12.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 1
+        },
+        {
+          "start": 300.0,
+          "rate": 12.0,
+          "lower_bound": 12.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 1
+        },
+        {
+          "start": 360.0,
+          "rate": null,
+          "lower_bound": 8.0,
+          "coverage": 40.0,
+          "complete": false,
+          "status": "revised",
+          "revision": 1
+        },
+        {
+          "start": 420.0,
+          "rate": null,
+          "lower_bound": 6.0,
+          "coverage": 30.0,
+          "complete": false,
+          "status": "final",
+          "revision": 1
+        },
+        {
+          "start": 480.0,
+          "rate": 12.0,
+          "lower_bound": 12.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 1
+        },
+        {
+          "start": 540.0,
+          "rate": null,
+          "lower_bound": 10.0,
+          "coverage": 50.0,
+          "complete": false,
+          "status": "final",
+          "revision": 1
+        },
+        {
+          "start": 600.0,
+          "rate": 12.0,
+          "lower_bound": 12.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 1
+        },
+        {
+          "start": 660.0,
+          "rate": 78.66666666666667,
+          "lower_bound": 78.6667,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 1
+        },
+        {
+          "start": 720.0,
+          "rate": 145.33333333333334,
+          "lower_bound": 145.3333,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 1
+        },
+        {
+          "start": 780.0,
+          "rate": 12.0,
+          "lower_bound": 12.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 1
+        },
+        {
+          "start": 840.0,
+          "rate": 12.0,
+          "lower_bound": 12.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 1
+        },
+        {
+          "start": 900.0,
+          "rate": 12.0,
+          "lower_bound": 12.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 1
+        },
+        {
+          "start": 960.0,
+          "rate": null,
+          "lower_bound": 8.0,
+          "coverage": 40.0,
+          "complete": false,
+          "status": "revised",
+          "revision": 1
+        },
+        {
+          "start": 1020.0,
+          "rate": null,
+          "lower_bound": 0.0,
+          "coverage": 0.0,
+          "complete": false,
+          "status": "final",
+          "revision": 0
+        },
+        {
+          "start": 1080.0,
+          "rate": null,
+          "lower_bound": 4.0,
+          "coverage": 20.0,
+          "complete": false,
+          "status": "final",
+          "revision": 1
+        },
+        {
+          "start": 1140.0,
+          "rate": 12.0,
+          "lower_bound": 12.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "provisional",
+          "revision": 1
+        }
+      ],
+      "naive": [
+        {
+          "start": 0.0,
+          "rate": 10.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 0
+        },
+        {
+          "start": 60.0,
+          "rate": 12.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 0
+        },
+        {
+          "start": 120.0,
+          "rate": 32.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 0
+        },
+        {
+          "start": 180.0,
+          "rate": 52.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 0
+        },
+        {
+          "start": 240.0,
+          "rate": 12.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 0
+        },
+        {
+          "start": 300.0,
+          "rate": 12.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 0
+        },
+        {
+          "start": 360.0,
+          "rate": 10.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 0
+        },
+        {
+          "start": 420.0,
+          "rate": 14.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 0
+        },
+        {
+          "start": 480.0,
+          "rate": 12.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 0
+        },
+        {
+          "start": 540.0,
+          "rate": 12.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 0
+        },
+        {
+          "start": 600.0,
+          "rate": 10.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 0
+        },
+        {
+          "start": 660.0,
+          "rate": 45.333333333333336,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 0
+        },
+        {
+          "start": 720.0,
+          "rate": 178.66666666666666,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 0
+        },
+        {
+          "start": 780.0,
+          "rate": 12.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 0
+        },
+        {
+          "start": 840.0,
+          "rate": 12.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 0
+        },
+        {
+          "start": 900.0,
+          "rate": 12.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 0
+        },
+        {
+          "start": 960.0,
+          "rate": 10.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 0
+        },
+        {
+          "start": 1080.0,
+          "rate": 26.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 0
+        }
+      ]
+    },
+    "host-c:http.requests": {
+      "true": [
+        {
+          "start": 0.0,
+          "rate": 20.0
+        },
+        {
+          "start": 60.0,
+          "rate": 20.0
+        },
+        {
+          "start": 120.0,
+          "rate": 20.0
+        },
+        {
+          "start": 180.0,
+          "rate": 20.0
+        },
+        {
+          "start": 240.0,
+          "rate": 20.0
+        },
+        {
+          "start": 300.0,
+          "rate": 20.0
+        },
+        {
+          "start": 360.0,
+          "rate": 20.0
+        },
+        {
+          "start": 420.0,
+          "rate": 20.0
+        },
+        {
+          "start": 480.0,
+          "rate": 46.666666666666664
+        },
+        {
+          "start": 540.0,
+          "rate": 33.333333333333336
+        },
+        {
+          "start": 600.0,
+          "rate": 20.0
+        },
+        {
+          "start": 660.0,
+          "rate": 20.0
+        },
+        {
+          "start": 720.0,
+          "rate": 20.0
+        },
+        {
+          "start": 780.0,
+          "rate": 20.0
+        },
+        {
+          "start": 840.0,
+          "rate": 20.0
+        },
+        {
+          "start": 900.0,
+          "rate": 20.0
+        },
+        {
+          "start": 960.0,
+          "rate": 20.0
+        },
+        {
+          "start": 1020.0,
+          "rate": 20.0
+        },
+        {
+          "start": 1080.0,
+          "rate": 20.0
+        },
+        {
+          "start": 1140.0,
+          "rate": 20.0
+        }
+      ],
+      "aligned": [
+        {
+          "start": 0.0,
+          "rate": 20.0,
+          "lower_bound": 20.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 0
+        },
+        {
+          "start": 60.0,
+          "rate": 20.0,
+          "lower_bound": 20.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 0
+        },
+        {
+          "start": 120.0,
+          "rate": 20.0,
+          "lower_bound": 20.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 0
+        },
+        {
+          "start": 180.0,
+          "rate": null,
+          "lower_bound": 16.6667,
+          "coverage": 50.0,
+          "complete": false,
+          "status": "final",
+          "revision": 0
+        },
+        {
+          "start": 240.0,
+          "rate": null,
+          "lower_bound": 3.3333,
+          "coverage": 10.0,
+          "complete": false,
+          "status": "final",
+          "revision": 0
+        },
+        {
+          "start": 300.0,
+          "rate": 20.0,
+          "lower_bound": 20.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 0
+        },
+        {
+          "start": 360.0,
+          "rate": 20.0,
+          "lower_bound": 20.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 0
+        },
+        {
+          "start": 420.0,
+          "rate": 20.0,
+          "lower_bound": 20.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 0
+        },
+        {
+          "start": 480.0,
+          "rate": 46.666666666666664,
+          "lower_bound": 46.6667,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 0
+        },
+        {
+          "start": 540.0,
+          "rate": 33.333333333333336,
+          "lower_bound": 33.3333,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 0
+        },
+        {
+          "start": 600.0,
+          "rate": 20.0,
+          "lower_bound": 20.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 0
+        },
+        {
+          "start": 660.0,
+          "rate": 20.0,
+          "lower_bound": 20.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 0
+        },
+        {
+          "start": 720.0,
+          "rate": 20.0,
+          "lower_bound": 20.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 0
+        },
+        {
+          "start": 780.0,
+          "rate": 20.0,
+          "lower_bound": 20.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 0
+        },
+        {
+          "start": 840.0,
+          "rate": null,
+          "lower_bound": 16.6667,
+          "coverage": 50.0,
+          "complete": false,
+          "status": "final",
+          "revision": 0
+        },
+        {
+          "start": 900.0,
+          "rate": null,
+          "lower_bound": 18.3333,
+          "coverage": 55.0,
+          "complete": false,
+          "status": "final",
+          "revision": 0
+        },
+        {
+          "start": 960.0,
+          "rate": 20.0,
+          "lower_bound": 20.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 0
+        },
+        {
+          "start": 1020.0,
+          "rate": 20.0,
+          "lower_bound": 20.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 0
+        },
+        {
+          "start": 1080.0,
+          "rate": 20.0,
+          "lower_bound": 20.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 0
+        }
+      ],
+      "provisional": [
+        {
+          "start": 0.0,
+          "rate": 20.0,
+          "lower_bound": 20.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 1
+        },
+        {
+          "start": 60.0,
+          "rate": 20.0,
+          "lower_bound": 20.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 1
+        },
+        {
+          "start": 120.0,
+          "rate": 20.0,
+          "lower_bound": 20.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 1
+        },
+        {
+          "start": 180.0,
+          "rate": 20.0,
+          "lower_bound": 20.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "revised",
+          "revision": 1
+        },
+        {
+          "start": 240.0,
+          "rate": null,
+          "lower_bound": 3.3333,
+          "coverage": 10.0,
+          "complete": false,
+          "status": "final",
+          "revision": 2
+        },
+        {
+          "start": 300.0,
+          "rate": 20.0,
+          "lower_bound": 20.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 1
+        },
+        {
+          "start": 360.0,
+          "rate": 20.0,
+          "lower_bound": 20.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 1
+        },
+        {
+          "start": 420.0,
+          "rate": 20.0,
+          "lower_bound": 20.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 1
+        },
+        {
+          "start": 480.0,
+          "rate": 46.666666666666664,
+          "lower_bound": 46.6667,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 1
+        },
+        {
+          "start": 540.0,
+          "rate": 33.333333333333336,
+          "lower_bound": 33.3333,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 1
+        },
+        {
+          "start": 600.0,
+          "rate": 20.0,
+          "lower_bound": 20.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 1
+        },
+        {
+          "start": 660.0,
+          "rate": 20.0,
+          "lower_bound": 20.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 1
+        },
+        {
+          "start": 720.0,
+          "rate": 20.0,
+          "lower_bound": 20.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 1
+        },
+        {
+          "start": 780.0,
+          "rate": 20.0,
+          "lower_bound": 20.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 1
+        },
+        {
+          "start": 840.0,
+          "rate": 20.0,
+          "lower_bound": 20.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "revised",
+          "revision": 1
+        },
+        {
+          "start": 900.0,
+          "rate": null,
+          "lower_bound": 18.3333,
+          "coverage": 55.0,
+          "complete": false,
+          "status": "final",
+          "revision": 5
+        },
+        {
+          "start": 960.0,
+          "rate": 20.0,
+          "lower_bound": 20.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 1
+        },
+        {
+          "start": 1020.0,
+          "rate": 20.0,
+          "lower_bound": 20.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 1
+        },
+        {
+          "start": 1080.0,
+          "rate": 20.0,
+          "lower_bound": 20.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 1
+        },
+        {
+          "start": 1140.0,
+          "rate": 20.0,
+          "lower_bound": 20.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "provisional",
+          "revision": 1
+        }
+      ],
+      "naive": [
+        {
+          "start": 0.0,
+          "rate": 16.666666666666668,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 0
+        },
+        {
+          "start": 60.0,
+          "rate": 20.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 0
+        },
+        {
+          "start": 120.0,
+          "rate": 20.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 0
+        },
+        {
+          "start": 180.0,
+          "rate": 20.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 0
+        },
+        {
+          "start": 240.0,
+          "rate": 20.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 0
+        },
+        {
+          "start": 300.0,
+          "rate": 20.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 0
+        },
+        {
+          "start": 360.0,
+          "rate": 20.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 0
+        },
+        {
+          "start": 420.0,
+          "rate": 20.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 0
+        },
+        {
+          "start": 480.0,
+          "rate": 40.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 0
+        },
+        {
+          "start": 540.0,
+          "rate": 40.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 0
+        },
+        {
+          "start": 600.0,
+          "rate": 20.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 0
+        },
+        {
+          "start": 660.0,
+          "rate": 20.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 0
+        },
+        {
+          "start": 720.0,
+          "rate": 20.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 0
+        },
+        {
+          "start": 780.0,
+          "rate": 20.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 0
+        },
+        {
+          "start": 840.0,
+          "rate": 20.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 0
+        },
+        {
+          "start": 900.0,
+          "rate": 18.333333333333332,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 0
+        },
+        {
+          "start": 960.0,
+          "rate": 20.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 0
+        },
+        {
+          "start": 1020.0,
+          "rate": 20.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 0
+        },
+        {
+          "start": 1080.0,
+          "rate": 20.0,
+          "coverage": 60.0,
+          "complete": true,
+          "status": "final",
+          "revision": 0
+        }
+      ]
+    }
+  },
+  "alert_events": {
+    "aligned": {
+      "host-a:net.rx": [
+        {
+          "rule": "spike:host-a:net.rx",
+          "target": "host-a:net.rx",
+          "window_start": 120.0,
+          "phase": "blind_spot",
+          "rate": null,
+          "lower_bound_rate": 41.666666666666664,
+          "threshold": 100.0,
+          "coverage": 50.0,
+          "width": 60.0,
+          "revision": 0,
+          "detail": "窗口覆盖率 83%，存在 10s 观测盲区（normal），不依据下界 41.6667/s 触发突增告警"
+        },
+        {
+          "rule": "spike:host-a:net.rx",
+          "target": "host-a:net.rx",
+          "window_start": 180.0,
+          "phase": "blind_spot",
+          "rate": null,
+          "lower_bound_rate": 0.0,
+          "threshold": 100.0,
+          "coverage": 0.0,
+          "width": 60.0,
+          "revision": 0,
+          "detail": "窗口覆盖率 0%，存在 60s 观测盲区（无配对），不依据下界 0.0000/s 触发突增告警"
+        },
+        {
+          "rule": "spike:host-a:net.rx",
+          "target": "host-a:net.rx",
+          "window_start": 240.0,
+          "phase": "blind_spot",
+          "rate": null,
+          "lower_bound_rate": 41.666666666666664,
+          "threshold": 100.0,
+          "coverage": 50.0,
+          "width": 60.0,
+          "revision": 0,
+          "detail": "窗口覆盖率 83%，存在 10s 观测盲区（normal），不依据下界 41.6667/s 触发突增告警"
+        },
+        {
+          "rule": "spike:host-a:net.rx",
+          "target": "host-a:net.rx",
+          "window_start": 300.0,
+          "phase": "blind_spot",
+          "rate": null,
+          "lower_bound_rate": 45.833333333333336,
+          "threshold": 100.0,
+          "coverage": 55.0,
+          "width": 60.0,
+          "revision": 0,
+          "detail": "窗口覆盖率 92%，存在 5s 观测盲区（normal），不依据下界 45.8333/s 触发突增告警"
+        },
+        {
+          "rule": "spike:host-a:net.rx",
+          "target": "host-a:net.rx",
+          "window_start": 420.0,
+          "phase": "fired",
+          "rate": 200.0,
+          "lower_bound_rate": 200.0,
+          "threshold": 100.0,
+          "coverage": 60.0,
+          "width": 60.0,
+          "revision": 0,
+          "detail": "终值速率 200.0000/s 超阈值 100.0/s"
+        },
+        {
+          "rule": "spike:host-a:net.rx",
+          "target": "host-a:net.rx",
+          "window_start": 720.0,
+          "phase": "blind_spot",
+          "rate": null,
+          "lower_bound_rate": 41.666666666666664,
+          "threshold": 100.0,
+          "coverage": 50.0,
+          "width": 60.0,
+          "revision": 0,
+          "detail": "窗口覆盖率 83%，存在 10s 观测盲区（normal），不依据下界 41.6667/s 触发突增告警"
+        },
+        {
+          "rule": "spike:host-a:net.rx",
+          "target": "host-a:net.rx",
+          "window_start": 780.0,
+          "phase": "blind_spot",
+          "rate": null,
+          "lower_bound_rate": 0.0,
+          "threshold": 100.0,
+          "coverage": 0.0,
+          "width": 60.0,
+          "revision": 0,
+          "detail": "窗口覆盖率 0%，存在 60s 观测盲区（无配对），不依据下界 0.0000/s 触发突增告警"
+        },
+        {
+          "rule": "spike:host-a:net.rx",
+          "target": "host-a:net.rx",
+          "window_start": 960.0,
+          "phase": "fired",
+          "rate": 130.0,
+          "lower_bound_rate": 130.0,
+          "threshold": 100.0,
+          "coverage": 60.0,
+          "width": 60.0,
+          "revision": 0,
+          "detail": "终值速率 130.0000/s 超阈值 100.0/s"
+        }
+      ],
+      "host-b:disk.writes": [
+        {
+          "rule": "spike:host-b:disk.writes",
+          "target": "host-b:disk.writes",
+          "window_start": 120.0,
+          "phase": "fired",
+          "rate": 42.0,
+          "lower_bound_rate": 42.0,
+          "threshold": 24.0,
+          "coverage": 60.0,
+          "width": 60.0,
+          "revision": 0,
+          "detail": "终值速率 42.0000/s 超阈值 24.0/s"
+        },
+        {
+          "rule": "spike:host-b:disk.writes",
+          "target": "host-b:disk.writes",
+          "window_start": 180.0,
+          "phase": "fired",
+          "rate": 42.0,
+          "lower_bound_rate": 42.0,
+          "threshold": 24.0,
+          "coverage": 60.0,
+          "width": 60.0,
+          "revision": 0,
+          "detail": "终值速率 42.0000/s 超阈值 24.0/s"
+        },
+        {
+          "rule": "spike:host-b:disk.writes",
+          "target": "host-b:disk.writes",
+          "window_start": 360.0,
+          "phase": "blind_spot",
+          "rate": null,
+          "lower_bound_rate": 6.0,
+          "threshold": 24.0,
+          "coverage": 30.0,
+          "width": 60.0,
+          "revision": 0,
+          "detail": "窗口覆盖率 50%，存在 30s 观测盲区（normal），不依据下界 6.0000/s 触发突增告警"
+        },
+        {
+          "rule": "spike:host-b:disk.writes",
+          "target": "host-b:disk.writes",
+          "window_start": 420.0,
+          "phase": "blind_spot",
+          "rate": null,
+          "lower_bound_rate": 6.0,
+          "threshold": 24.0,
+          "coverage": 30.0,
+          "width": 60.0,
+          "revision": 0,
+          "detail": "窗口覆盖率 50%，存在 30s 观测盲区（normal），不依据下界 6.0000/s 触发突增告警"
+        },
+        {
+          "rule": "spike:host-b:disk.writes",
+          "target": "host-b:disk.writes",
+          "window_start": 540.0,
+          "phase": "blind_spot",
+          "rate": null,
+          "lower_bound_rate": 10.0,
+          "threshold": 24.0,
+          "coverage": 50.0,
+          "width": 60.0,
+          "revision": 0,
+          "detail": "窗口覆盖率 83%，存在 10s 观测盲区（normal），不依据下界 10.0000/s 触发突增告警"
+        },
+        {
+          "rule": "spike:host-b:disk.writes",
+          "target": "host-b:disk.writes",
+          "window_start": 660.0,
+          "phase": "fired",
+          "rate": 78.66666666666667,
+          "lower_bound_rate": 78.66666666666667,
+          "threshold": 24.0,
+          "coverage": 60.0,
+          "width": 60.0,
+          "revision": 0,
+          "detail": "终值速率 78.6667/s 超阈值 24.0/s"
+        },
+        {
+          "rule": "spike:host-b:disk.writes",
+          "target": "host-b:disk.writes",
+          "window_start": 720.0,
+          "phase": "fired",
+          "rate": 145.33333333333334,
+          "lower_bound_rate": 145.33333333333334,
+          "threshold": 24.0,
+          "coverage": 60.0,
+          "width": 60.0,
+          "revision": 0,
+          "detail": "终值速率 145.3333/s 超阈值 24.0/s"
+        },
+        {
+          "rule": "spike:host-b:disk.writes",
+          "target": "host-b:disk.writes",
+          "window_start": 960.0,
+          "phase": "blind_spot",
+          "rate": null,
+          "lower_bound_rate": 6.0,
+          "threshold": 24.0,
+          "coverage": 30.0,
+          "width": 60.0,
+          "revision": 0,
+          "detail": "窗口覆盖率 50%，存在 30s 观测盲区（normal），不依据下界 6.0000/s 触发突增告警"
+        },
+        {
+          "rule": "spike:host-b:disk.writes",
+          "target": "host-b:disk.writes",
+          "window_start": 1020.0,
+          "phase": "blind_spot",
+          "rate": null,
+          "lower_bound_rate": 0.0,
+          "threshold": 24.0,
+          "coverage": 0.0,
+          "width": 60.0,
+          "revision": 0,
+          "detail": "窗口覆盖率 0%，存在 60s 观测盲区（无配对），不依据下界 0.0000/s 触发突增告警"
+        },
+        {
+          "rule": "spike:host-b:disk.writes",
+          "target": "host-b:disk.writes",
+          "window_start": 1080.0,
+          "phase": "blind_spot",
+          "rate": null,
+          "lower_bound_rate": 4.0,
+          "threshold": 24.0,
+          "coverage": 20.0,
+          "width": 60.0,
+          "revision": 0,
+          "detail": "窗口覆盖率 33%，存在 40s 观测盲区（normal），不依据下界 4.0000/s 触发突增告警"
+        }
+      ],
+      "host-c:http.requests": [
+        {
+          "rule": "spike:host-c:http.requests",
+          "target": "host-c:http.requests",
+          "window_start": 180.0,
+          "phase": "blind_spot",
+          "rate": null,
+          "lower_bound_rate": 16.666666666666668,
+          "threshold": 40.0,
+          "coverage": 50.0,
+          "width": 60.0,
+          "revision": 0,
+          "detail": "窗口覆盖率 83%，存在 10s 观测盲区（normal），不依据下界 16.6667/s 触发突增告警"
+        },
+        {
+          "rule": "spike:host-c:http.requests",
+          "target": "host-c:http.requests",
+          "window_start": 240.0,
+          "phase": "blind_spot",
+          "rate": null,
+          "lower_bound_rate": 3.3333333333333335,
+          "threshold": 40.0,
+          "coverage": 10.0,
+          "width": 60.0,
+          "revision": 0,
+          "detail": "窗口覆盖率 17%，存在 50s 观测盲区（normal），不依据下界 3.3333/s 触发突增告警"
+        },
+        {
+          "rule": "spike:host-c:http.requests",
+          "target": "host-c:http.requests",
+          "window_start": 480.0,
+          "phase": "fired",
+          "rate": 46.666666666666664,
+          "lower_bound_rate": 46.666666666666664,
+          "threshold": 40.0,
+          "coverage": 60.0,
+          "width": 60.0,
+          "revision": 0,
+          "detail": "终值速率 46.6667/s 超阈值 40.0/s"
+        },
+        {
+          "rule": "spike:host-c:http.requests",
+          "target": "host-c:http.requests",
+          "window_start": 840.0,
+          "phase": "blind_spot",
+          "rate": null,
+          "lower_bound_rate": 16.666666666666668,
+          "threshold": 40.0,
+          "coverage": 50.0,
+          "width": 60.0,
+          "revision": 0,
+          "detail": "窗口覆盖率 83%，存在 10s 观测盲区（normal），不依据下界 16.6667/s 触发突增告警"
+        },
+        {
+          "rule": "spike:host-c:http.requests",
+          "target": "host-c:http.requests",
+          "window_start": 900.0,
+          "phase": "blind_spot",
+          "rate": null,
+          "lower_bound_rate": 18.333333333333332,
+          "threshold": 40.0,
+          "coverage": 55.0,
+          "width": 60.0,
+          "revision": 0,
+          "detail": "窗口覆盖率 92%，存在 5s 观测盲区（normal），不依据下界 18.3333/s 触发突增告警"
+        }
+      ]
+    },
+    "provisional": {
+      "host-a:net.rx": [
+        {
+          "rule": "spike:host-a:net.rx",
+          "target": "host-a:net.rx",
+          "window_start": 120.0,
+          "phase": "blind_spot",
+          "rate": null,
+          "lower_bound_rate": 41.666666666666664,
+          "threshold": 100.0,
+          "coverage": 50.0,
+          "width": 60.0,
+          "revision": 0,
+          "detail": "窗口覆盖率 83%，存在 10s 观测盲区（normal），不依据下界 41.6667/s 触发突增告警"
+        },
+        {
+          "rule": "spike:host-a:net.rx",
+          "target": "host-a:net.rx",
+          "window_start": 180.0,
+          "phase": "blind_spot",
+          "rate": null,
+          "lower_bound_rate": 0.0,
+          "threshold": 100.0,
+          "coverage": 0.0,
+          "width": 60.0,
+          "revision": 0,
+          "detail": "窗口覆盖率 0%，存在 60s 观测盲区（无配对），不依据下界 0.0000/s 触发突增告警"
+        },
+        {
+          "rule": "spike:host-a:net.rx",
+          "target": "host-a:net.rx",
+          "window_start": 180.0,
+          "phase": "blind_spot",
+          "rate": null,
+          "lower_bound_rate": 8.333333333333334,
+          "threshold": 100.0,
+          "coverage": 10.0,
+          "width": 60.0,
+          "revision": 1,
+          "detail": "窗口覆盖率 17%，存在 50s 观测盲区（normal），不依据下界 8.3333/s 触发突增告警"
+        },
+        {
+          "rule": "spike:host-a:net.rx",
+          "target": "host-a:net.rx",
+          "window_start": 240.0,
+          "phase": "blind_spot",
+          "rate": null,
+          "lower_bound_rate": 41.666666666666664,
+          "threshold": 100.0,
+          "coverage": 50.0,
+          "width": 60.0,
+          "revision": 1,
+          "detail": "窗口覆盖率 83%，存在 10s 观测盲区（normal），不依据下界 41.6667/s 触发突增告警"
+        },
+        {
+          "rule": "spike:host-a:net.rx",
+          "target": "host-a:net.rx",
+          "window_start": 240.0,
+          "phase": "blind_spot",
+          "rate": null,
+          "lower_bound_rate": 41.666666666666664,
+          "threshold": 100.0,
+          "coverage": 50.0,
+          "width": 60.0,
+          "revision": 1,
+          "detail": "窗口覆盖率 83%，存在 10s 观测盲区（normal），不依据下界 41.6667/s 触发突增告警"
+        },
+        {
+          "rule": "spike:host-a:net.rx",
+          "target": "host-a:net.rx",
+          "window_start": 300.0,
+          "phase": "blind_spot",
+          "rate": null,
+          "lower_bound_rate": 45.833333333333336,
+          "threshold": 100.0,
+          "coverage": 55.0,
+          "width": 60.0,
+          "revision": 1,
+          "detail": "窗口覆盖率 92%，存在 5s 观测盲区（normal），不依据下界 45.8333/s 触发突增告警"
+        },
+        {
+          "rule": "spike:host-a:net.rx",
+          "target": "host-a:net.rx",
+          "window_start": 300.0,
+          "phase": "blind_spot",
+          "rate": null,
+          "lower_bound_rate": 45.833333333333336,
+          "threshold": 100.0,
+          "coverage": 55.0,
+          "width": 60.0,
+          "revision": 1,
+          "detail": "窗口覆盖率 92%，存在 5s 观测盲区（normal），不依据下界 45.8333/s 触发突增告警"
+        },
+        {
+          "rule": "spike:host-a:net.rx",
+          "target": "host-a:net.rx",
+          "window_start": 420.0,
+          "phase": "pending",
+          "rate": 200.0,
+          "lower_bound_rate": 200.0,
+          "threshold": 100.0,
+          "coverage": 60.0,
+          "width": 60.0,
+          "revision": 1,
+          "detail": "临时值超阈值，挂起等待窗口关闭确认"
+        },
+        {
+          "rule": "spike:host-a:net.rx",
+          "target": "host-a:net.rx",
+          "window_start": 420.0,
+          "phase": "fired",
+          "rate": 200.0,
+          "lower_bound_rate": 200.0,
+          "threshold": 100.0,
+          "coverage": 60.0,
+          "width": 60.0,
+          "revision": 1,
+          "detail": "临时挂起经终值确认：终值速率 200.0000/s 超阈值 100.0/s"
+        },
+        {
+          "rule": "spike:host-a:net.rx",
+          "target": "host-a:net.rx",
+          "window_start": 720.0,
+          "phase": "blind_spot",
+          "rate": null,
+          "lower_bound_rate": 41.666666666666664,
+          "threshold": 100.0,
+          "coverage": 50.0,
+          "width": 60.0,
+          "revision": 0,
+          "detail": "窗口覆盖率 83%，存在 10s 观测盲区（normal），不依据下界 41.6667/s 触发突增告警"
+        },
+        {
+          "rule": "spike:host-a:net.rx",
+          "target": "host-a:net.rx",
+          "window_start": 780.0,
+          "phase": "blind_spot",
+          "rate": null,
+          "lower_bound_rate": 0.0,
+          "threshold": 100.0,
+          "coverage": 0.0,
+          "width": 60.0,
+          "revision": 0,
+          "detail": "窗口覆盖率 0%，存在 60s 观测盲区（无配对），不依据下界 0.0000/s 触发突增告警"
+        },
+        {
+          "rule": "spike:host-a:net.rx",
+          "target": "host-a:net.rx",
+          "window_start": 780.0,
+          "phase": "blind_spot",
+          "rate": null,
+          "lower_bound_rate": 25.0,
+          "threshold": 100.0,
+          "coverage": 30.0,
+          "width": 60.0,
+          "revision": 1,
+          "detail": "窗口覆盖率 50%，存在 30s 观测盲区（normal），不依据下界 25.0000/s 触发突增告警"
+        },
+        {
+          "rule": "spike:host-a:net.rx",
+          "target": "host-a:net.rx",
+          "window_start": 780.0,
+          "phase": "blind_spot",
+          "rate": null,
+          "lower_bound_rate": 41.666666666666664,
+          "threshold": 100.0,
+          "coverage": 50.0,
+          "width": 60.0,
+          "revision": 2,
+          "detail": "窗口覆盖率 83%，存在 10s 观测盲区（normal），不依据下界 41.6667/s 触发突增告警"
+        },
+        {
+          "rule": "spike:host-a:net.rx",
+          "target": "host-a:net.rx",
+          "window_start": 780.0,
+          "phase": "blind_spot",
+          "rate": null,
+          "lower_bound_rate": 45.833333333333336,
+          "threshold": 100.0,
+          "coverage": 55.0,
+          "width": 60.0,
+          "revision": 3,
+          "detail": "窗口覆盖率 92%，存在 5s 观测盲区（normal），不依据下界 45.8333/s 触发突增告警"
+        },
+        {
+          "rule": "spike:host-a:net.rx",
+          "target": "host-a:net.rx",
+          "window_start": 960.0,
+          "phase": "pending",
+          "rate": 130.0,
+          "lower_bound_rate": 130.0,
+          "threshold": 100.0,
+          "coverage": 60.0,
+          "width": 60.0,
+          "revision": 1,
+          "detail": "临时值超阈值，挂起等待窗口关闭确认"
+        },
+        {
+          "rule": "spike:host-a:net.rx",
+          "target": "host-a:net.rx",
+          "window_start": 960.0,
+          "phase": "fired",
+          "rate": 130.0,
+          "lower_bound_rate": 130.0,
+          "threshold": 100.0,
+          "coverage": 60.0,
+          "width": 60.0,
+          "revision": 1,
+          "detail": "临时挂起经终值确认：终值速率 130.0000/s 超阈值 100.0/s"
+        }
+      ],
+      "host-b:disk.writes": [
+        {
+          "rule": "spike:host-b:disk.writes",
+          "target": "host-b:disk.writes",
+          "window_start": 120.0,
+          "phase": "pending",
+          "rate": 42.0,
+          "lower_bound_rate": 42.0,
+          "threshold": 24.0,
+          "coverage": 60.0,
+          "width": 60.0,
+          "revision": 1,
+          "detail": "临时值超阈值，挂起等待窗口关闭确认"
+        },
+        {
+          "rule": "spike:host-b:disk.writes",
+          "target": "host-b:disk.writes",
+          "window_start": 120.0,
+          "phase": "fired",
+          "rate": 42.0,
+          "lower_bound_rate": 42.0,
+          "threshold": 24.0,
+          "coverage": 60.0,
+          "width": 60.0,
+          "revision": 1,
+          "detail": "临时挂起经终值确认：终值速率 42.0000/s 超阈值 24.0/s"
+        },
+        {
+          "rule": "spike:host-b:disk.writes",
+          "target": "host-b:disk.writes",
+          "window_start": 180.0,
+          "phase": "pending",
+          "rate": 42.0,
+          "lower_bound_rate": 42.0,
+          "threshold": 24.0,
+          "coverage": 60.0,
+          "width": 60.0,
+          "revision": 1,
+          "detail": "临时值超阈值，挂起等待窗口关闭确认"
+        },
+        {
+          "rule": "spike:host-b:disk.writes",
+          "target": "host-b:disk.writes",
+          "window_start": 180.0,
+          "phase": "fired",
+          "rate": 42.0,
+          "lower_bound_rate": 42.0,
+          "threshold": 24.0,
+          "coverage": 60.0,
+          "width": 60.0,
+          "revision": 1,
+          "detail": "临时挂起经终值确认：终值速率 42.0000/s 超阈值 24.0/s"
+        },
+        {
+          "rule": "spike:host-b:disk.writes",
+          "target": "host-b:disk.writes",
+          "window_start": 360.0,
+          "phase": "blind_spot",
+          "rate": null,
+          "lower_bound_rate": 6.0,
+          "threshold": 24.0,
+          "coverage": 30.0,
+          "width": 60.0,
+          "revision": 0,
+          "detail": "窗口覆盖率 50%，存在 30s 观测盲区（normal），不依据下界 6.0000/s 触发突增告警"
+        },
+        {
+          "rule": "spike:host-b:disk.writes",
+          "target": "host-b:disk.writes",
+          "window_start": 360.0,
+          "phase": "blind_spot",
+          "rate": null,
+          "lower_bound_rate": 8.0,
+          "threshold": 24.0,
+          "coverage": 40.0,
+          "width": 60.0,
+          "revision": 1,
+          "detail": "窗口覆盖率 67%，存在 20s 观测盲区（normal），不依据下界 8.0000/s 触发突增告警"
+        },
+        {
+          "rule": "spike:host-b:disk.writes",
+          "target": "host-b:disk.writes",
+          "window_start": 420.0,
+          "phase": "blind_spot",
+          "rate": null,
+          "lower_bound_rate": 6.0,
+          "threshold": 24.0,
+          "coverage": 30.0,
+          "width": 60.0,
+          "revision": 1,
+          "detail": "窗口覆盖率 50%，存在 30s 观测盲区（normal），不依据下界 6.0000/s 触发突增告警"
+        },
+        {
+          "rule": "spike:host-b:disk.writes",
+          "target": "host-b:disk.writes",
+          "window_start": 420.0,
+          "phase": "blind_spot",
+          "rate": null,
+          "lower_bound_rate": 6.0,
+          "threshold": 24.0,
+          "coverage": 30.0,
+          "width": 60.0,
+          "revision": 1,
+          "detail": "窗口覆盖率 50%，存在 30s 观测盲区（normal），不依据下界 6.0000/s 触发突增告警"
+        },
+        {
+          "rule": "spike:host-b:disk.writes",
+          "target": "host-b:disk.writes",
+          "window_start": 540.0,
+          "phase": "blind_spot",
+          "rate": null,
+          "lower_bound_rate": 10.0,
+          "threshold": 24.0,
+          "coverage": 50.0,
+          "width": 60.0,
+          "revision": 1,
+          "detail": "窗口覆盖率 83%，存在 10s 观测盲区（normal），不依据下界 10.0000/s 触发突增告警"
+        },
+        {
+          "rule": "spike:host-b:disk.writes",
+          "target": "host-b:disk.writes",
+          "window_start": 540.0,
+          "phase": "blind_spot",
+          "rate": null,
+          "lower_bound_rate": 10.0,
+          "threshold": 24.0,
+          "coverage": 50.0,
+          "width": 60.0,
+          "revision": 1,
+          "detail": "窗口覆盖率 83%，存在 10s 观测盲区（normal），不依据下界 10.0000/s 触发突增告警"
+        },
+        {
+          "rule": "spike:host-b:disk.writes",
+          "target": "host-b:disk.writes",
+          "window_start": 660.0,
+          "phase": "pending",
+          "rate": 78.66666666666667,
+          "lower_bound_rate": 78.66666666666667,
+          "threshold": 24.0,
+          "coverage": 60.0,
+          "width": 60.0,
+          "revision": 1,
+          "detail": "临时值超阈值，挂起等待窗口关闭确认"
+        },
+        {
+          "rule": "spike:host-b:disk.writes",
+          "target": "host-b:disk.writes",
+          "window_start": 660.0,
+          "phase": "fired",
+          "rate": 78.66666666666667,
+          "lower_bound_rate": 78.66666666666667,
+          "threshold": 24.0,
+          "coverage": 60.0,
+          "width": 60.0,
+          "revision": 1,
+          "detail": "临时挂起经终值确认：终值速率 78.6667/s 超阈值 24.0/s"
+        },
+        {
+          "rule": "spike:host-b:disk.writes",
+          "target": "host-b:disk.writes",
+          "window_start": 720.0,
+          "phase": "pending",
+          "rate": 145.33333333333334,
+          "lower_bound_rate": 145.33333333333334,
+          "threshold": 24.0,
+          "coverage": 60.0,
+          "width": 60.0,
+          "revision": 1,
+          "detail": "临时值超阈值，挂起等待窗口关闭确认"
+        },
+        {
+          "rule": "spike:host-b:disk.writes",
+          "target": "host-b:disk.writes",
+          "window_start": 720.0,
+          "phase": "fired",
+          "rate": 145.33333333333334,
+          "lower_bound_rate": 145.33333333333334,
+          "threshold": 24.0,
+          "coverage": 60.0,
+          "width": 60.0,
+          "revision": 1,
+          "detail": "临时挂起经终值确认：终值速率 145.3333/s 超阈值 24.0/s"
+        },
+        {
+          "rule": "spike:host-b:disk.writes",
+          "target": "host-b:disk.writes",
+          "window_start": 960.0,
+          "phase": "blind_spot",
+          "rate": null,
+          "lower_bound_rate": 6.0,
+          "threshold": 24.0,
+          "coverage": 30.0,
+          "width": 60.0,
+          "revision": 0,
+          "detail": "窗口覆盖率 50%，存在 30s 观测盲区（normal），不依据下界 6.0000/s 触发突增告警"
+        },
+        {
+          "rule": "spike:host-b:disk.writes",
+          "target": "host-b:disk.writes",
+          "window_start": 1020.0,
+          "phase": "blind_spot",
+          "rate": null,
+          "lower_bound_rate": 0.0,
+          "threshold": 24.0,
+          "coverage": 0.0,
+          "width": 60.0,
+          "revision": 0,
+          "detail": "窗口覆盖率 0%，存在 60s 观测盲区（无配对），不依据下界 0.0000/s 触发突增告警"
+        },
+        {
+          "rule": "spike:host-b:disk.writes",
+          "target": "host-b:disk.writes",
+          "window_start": 960.0,
+          "phase": "blind_spot",
+          "rate": null,
+          "lower_bound_rate": 8.0,
+          "threshold": 24.0,
+          "coverage": 40.0,
+          "width": 60.0,
+          "revision": 1,
+          "detail": "窗口覆盖率 67%，存在 20s 观测盲区（normal），不依据下界 8.0000/s 触发突增告警"
+        },
+        {
+          "rule": "spike:host-b:disk.writes",
+          "target": "host-b:disk.writes",
+          "window_start": 1080.0,
+          "phase": "blind_spot",
+          "rate": null,
+          "lower_bound_rate": 4.0,
+          "threshold": 24.0,
+          "coverage": 20.0,
+          "width": 60.0,
+          "revision": 1,
+          "detail": "窗口覆盖率 33%，存在 40s 观测盲区（normal），不依据下界 4.0000/s 触发突增告警"
+        },
+        {
+          "rule": "spike:host-b:disk.writes",
+          "target": "host-b:disk.writes",
+          "window_start": 1080.0,
+          "phase": "blind_spot",
+          "rate": null,
+          "lower_bound_rate": 4.0,
+          "threshold": 24.0,
+          "coverage": 20.0,
+          "width": 60.0,
+          "revision": 1,
+          "detail": "窗口覆盖率 33%，存在 40s 观测盲区（normal），不依据下界 4.0000/s 触发突增告警"
+        }
+      ],
+      "host-c:http.requests": [
+        {
+          "rule": "spike:host-c:http.requests",
+          "target": "host-c:http.requests",
+          "window_start": 180.0,
+          "phase": "blind_spot",
+          "rate": null,
+          "lower_bound_rate": 16.666666666666668,
+          "threshold": 40.0,
+          "coverage": 50.0,
+          "width": 60.0,
+          "revision": 0,
+          "detail": "窗口覆盖率 83%，存在 10s 观测盲区（normal），不依据下界 16.6667/s 触发突增告警"
+        },
+        {
+          "rule": "spike:host-c:http.requests",
+          "target": "host-c:http.requests",
+          "window_start": 240.0,
+          "phase": "blind_spot",
+          "rate": null,
+          "lower_bound_rate": 0.0,
+          "threshold": 40.0,
+          "coverage": 0.0,
+          "width": 60.0,
+          "revision": 1,
+          "detail": "窗口覆盖率 0%，存在 60s 观测盲区（无配对），不依据下界 0.0000/s 触发突增告警"
+        },
+        {
+          "rule": "spike:host-c:http.requests",
+          "target": "host-c:http.requests",
+          "window_start": 240.0,
+          "phase": "blind_spot",
+          "rate": null,
+          "lower_bound_rate": 3.3333333333333335,
+          "threshold": 40.0,
+          "coverage": 10.0,
+          "width": 60.0,
+          "revision": 2,
+          "detail": "窗口覆盖率 17%，存在 50s 观测盲区（normal），不依据下界 3.3333/s 触发突增告警"
+        },
+        {
+          "rule": "spike:host-c:http.requests",
+          "target": "host-c:http.requests",
+          "window_start": 240.0,
+          "phase": "blind_spot",
+          "rate": null,
+          "lower_bound_rate": 3.3333333333333335,
+          "threshold": 40.0,
+          "coverage": 10.0,
+          "width": 60.0,
+          "revision": 2,
+          "detail": "窗口覆盖率 17%，存在 50s 观测盲区（normal），不依据下界 3.3333/s 触发突增告警"
+        },
+        {
+          "rule": "spike:host-c:http.requests",
+          "target": "host-c:http.requests",
+          "window_start": 480.0,
+          "phase": "pending",
+          "rate": 46.666666666666664,
+          "lower_bound_rate": 46.666666666666664,
+          "threshold": 40.0,
+          "coverage": 60.0,
+          "width": 60.0,
+          "revision": 1,
+          "detail": "临时值超阈值，挂起等待窗口关闭确认"
+        },
+        {
+          "rule": "spike:host-c:http.requests",
+          "target": "host-c:http.requests",
+          "window_start": 480.0,
+          "phase": "fired",
+          "rate": 46.666666666666664,
+          "lower_bound_rate": 46.666666666666664,
+          "threshold": 40.0,
+          "coverage": 60.0,
+          "width": 60.0,
+          "revision": 1,
+          "detail": "临时挂起经终值确认：终值速率 46.6667/s 超阈值 40.0/s"
+        },
+        {
+          "rule": "spike:host-c:http.requests",
+          "target": "host-c:http.requests",
+          "window_start": 840.0,
+          "phase": "blind_spot",
+          "rate": null,
+          "lower_bound_rate": 16.666666666666668,
+          "threshold": 40.0,
+          "coverage": 50.0,
+          "width": 60.0,
+          "revision": 0,
+          "detail": "窗口覆盖率 83%，存在 10s 观测盲区（normal），不依据下界 16.6667/s 触发突增告警"
+        },
+        {
+          "rule": "spike:host-c:http.requests",
+          "target": "host-c:http.requests",
+          "window_start": 900.0,
+          "phase": "blind_spot",
+          "rate": null,
+          "lower_bound_rate": 0.0,
+          "threshold": 40.0,
+          "coverage": 0.0,
+          "width": 60.0,
+          "revision": 1,
+          "detail": "窗口覆盖率 0%，存在 60s 观测盲区（无配对），不依据下界 0.0000/s 触发突增告警"
+        },
+        {
+          "rule": "spike:host-c:http.requests",
+          "target": "host-c:http.requests",
+          "window_start": 900.0,
+          "phase": "blind_spot",
+          "rate": null,
+          "lower_bound_rate": 6.666666666666667,
+          "threshold": 40.0,
+          "coverage": 20.0,
+          "width": 60.0,
+          "revision": 2,
+          "detail": "窗口覆盖率 33%，存在 40s 观测盲区（normal），不依据下界 6.6667/s 触发突增告警"
+        },
+        {
+          "rule": "spike:host-c:http.requests",
+          "target": "host-c:http.requests",
+          "window_start": 900.0,
+          "phase": "blind_spot",
+          "rate": null,
+          "lower_bound_rate": 10.0,
+          "threshold": 40.0,
+          "coverage": 30.0,
+          "width": 60.0,
+          "revision": 3,
+          "detail": "窗口覆盖率 50%，存在 30s 观测盲区（normal），不依据下界 10.0000/s 触发突增告警"
+        },
+        {
+          "rule": "spike:host-c:http.requests",
+          "target": "host-c:http.requests",
+          "window_start": 900.0,
+          "phase": "blind_spot",
+          "rate": null,
+          "lower_bound_rate": 16.666666666666668,
+          "threshold": 40.0,
+          "coverage": 50.0,
+          "width": 60.0,
+          "revision": 4,
+          "detail": "窗口覆盖率 83%，存在 10s 观测盲区（normal），不依据下界 16.6667/s 触发突增告警"
+        },
+        {
+          "rule": "spike:host-c:http.requests",
+          "target": "host-c:http.requests",
+          "window_start": 900.0,
+          "phase": "blind_spot",
+          "rate": null,
+          "lower_bound_rate": 18.333333333333332,
+          "threshold": 40.0,
+          "coverage": 55.0,
+          "width": 60.0,
+          "revision": 5,
+          "detail": "窗口覆盖率 92%，存在 5s 观测盲区（normal），不依据下界 18.3333/s 触发突增告警"
+        },
+        {
+          "rule": "spike:host-c:http.requests",
+          "target": "host-c:http.requests",
+          "window_start": 900.0,
+          "phase": "blind_spot",
+          "rate": null,
+          "lower_bound_rate": 18.333333333333332,
+          "threshold": 40.0,
+          "coverage": 55.0,
+          "width": 60.0,
+          "revision": 5,
+          "detail": "窗口覆盖率 92%，存在 5s 观测盲区（normal），不依据下界 18.3333/s 触发突增告警"
+        }
+      ]
+    }
+  }
+}
